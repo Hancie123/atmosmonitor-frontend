@@ -8,7 +8,7 @@ It talks to the Laravel backend only through its JSON API.
 | **atmosmonitor-frontend** (this) | React SPA, served as static files by nginx |
 | [atmosmonitor](https://github.com/Hancie123/atmosmonitor) | Laravel backend: JSON API, admin auth, devices, AQI sync |
 | [atmosmonitor-services](https://github.com/Hancie123/atmosmonitor-services) | NestJS microservices (ingestion, processor, alerts) and the API gateway |
-| [atmosmonitor-infra](https://github.com/Hancie123/atmosmonitor-infra) | Terraform for Azure and AWS, deploy workflows, full-stack Docker Compose, load tests |
+| [atmosmonitor-infra](https://github.com/Hancie123/atmosmonitor-infra) | Kubernetes manifests for Azure Kubernetes Service (AKS), deploy workflow, full-stack Docker Compose, k6 load tests |
 | [atmosmonitor-firmware](https://github.com/Hancie123/atmosmonitor-firmware) | ESP32 sensor-node firmware |
 
 ## Stack
